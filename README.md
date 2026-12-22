@@ -2,7 +2,12 @@
 
 압친(apchin) 카카오톡 테마 v2.0 배포용 저장소입니다. (제작: 코스트)
 
-## 다운로드
+## 3.0 (새 디자인)
+
+- iOS: [apchin-theme-v3.ktheme](https://github.com/DevToolXD/abcd/raw/refs/heads/claude/two-file-download-egi11f/downloads/apchin-theme-v3.ktheme)
+- 소스: `theme-src/` (`build.js`로 이미지 렌더링, `pack.py`로 ktheme/APK 묶기)
+
+## 2.0 다운로드
 
 | 플랫폼 | 파일 | 크기 | 링크 |
 | --- | --- | --- | --- |

@@ -1,0 +1,250 @@
+/*
+ 압친 테마 v3
+ 코발트 #2233E6 / 얼음 #CFE7EA / 티얼 #A9CDD3 / 잉크 #0D0F16 / 라임 #6FFB3C
+ */
+
+ManifestStyle
+{
+    -kakaotalk-theme-name: '압친 3.0';
+    -kakaotalk-theme-version: '3.0';
+    -kakaotalk-theme-url: '';
+    -kakaotalk-author-name: '코스트';
+    -kakaotalk-theme-id: 'apchin3';
+}
+
+
+/*
+ TabBar Style : 하단 탭바
+ */
+
+TabBarStyle-Main
+{
+    background-color: #FFFFFF;
+    -ios-background-image: 'maintabBgImage.png';
+
+    -ios-home-normal-icon-image: 'maintabIcoHome.png';
+    -ios-home-selected-icon-image: 'maintabIcoHomeSelected.png';
+
+    -ios-friends-normal-icon-image: 'maintabIcoFriends.png';
+    -ios-friends-selected-icon-image: 'maintabIcoFriendsSelected.png';
+
+    -ios-chats-normal-icon-image: 'maintabIcoChats.png';
+    -ios-chats-selected-icon-image: 'maintabIcoChatsSelected.png';
+
+    -ios-find-normal-icon-image: 'maintabIcoFind.png';
+    -ios-find-selected-icon-image: 'maintabIcoFindSelected.png';
+
+    -ios-browse-normal-icon-image: 'maintabIcoBrowse.png';
+    -ios-browse-selected-icon-image: 'maintabIcoBrowseSelected.png';
+
+    -ios-view-normal-icon-image: 'maintabIcoView.png';
+    -ios-view-selected-icon-image: 'maintabIcoViewSelected.png';
+
+    -ios-piccoma-normal-icon-image: 'maintabIcoPiccoma.png';
+    -ios-piccoma-selected-icon-image: 'maintabIcoPiccomaSelected.png';
+
+    -ios-shopping-normal-icon-image: 'maintabIcoShopping.png';
+    -ios-shopping-selected-icon-image: 'maintabIcoShoppingSelected.png';
+
+    -ios-call-normal-icon-image: 'maintabIcoCall.png';
+    -ios-call-selected-icon-image: 'maintabIcoCallSelected.png';
+
+    -ios-more-normal-icon-image: 'maintabIcoMore.png';
+    -ios-more-selected-icon-image: 'maintabIcoMoreSelected.png';
+}
+
+
+/*
+ MainView Style : 친구 / 채팅 목록
+ */
+
+HeaderStyle-Main
+{
+    -ios-text-color: #0D0F16;
+
+    -ios-tab-text-color: #4A585E;
+    -ios-tab-highlighted-text-color: #2233E6;
+}
+
+MainViewStyle-Primary
+{
+    background-color: #F6FAFB;
+    -ios-background-image: 'mainBgImage.png';
+
+    -ios-text-color: #0D0F16;
+    -ios-highlighted-text-color: #0D0F16;
+
+    -ios-description-text-color: #4A585E;
+    -ios-description-highlighted-text-color: #4A585E;
+
+    -ios-paragraph-text-color: #4A585E;
+    -ios-paragraph-highlighted-text-color: #4A585E;
+
+    -ios-normal-background-color: #F6FAFB;
+    -ios-normal-background-alpha: 0.0;
+
+    -ios-selected-background-color: #2233E6;
+    -ios-selected-background-alpha: 0.08;
+}
+
+MainViewStyle-Secondary
+{
+    background-color: #E6F0F2;
+}
+
+SectionTitleStyle-Main
+{
+    border-color: #0D0F16;
+    border-alpha: 0.08;
+
+    -ios-text-color: #4A585E;
+    -ios-text-alpha: 1.0;
+}
+
+FeatureStyle-Primary
+{
+    -ios-text-color: #2233E6;
+}
+
+
+/*
+ DefaultProfile Style : 기본 프로필 (압친)
+ */
+
+DefaultProfileStyle
+{
+    -ios-profile-images: 'profileImg01.png', 'profileImg02.png';
+}
+
+
+/*
+ ChatRoom Style
+ */
+
+BackgroundStyle-ChatRoom
+{
+    background-color: #B4D5DA;
+    -ios-background-image: 'chatroomBgImage.png';
+}
+
+InputBarStyle-Chat
+{
+    background-color: #F6FAFB;
+
+    -ios-send-normal-background-color: #2233E6;
+    -ios-send-normal-foreground-color: #6FFB3C;
+
+    -ios-send-highlighted-background-color: #6FFB3C;
+    -ios-send-highlighted-foreground-color: #0D0F16;
+
+    -ios-button-normal-foreground-color: #0D0F16;
+    -ios-button-highlighted-foreground-color: #2233E6;
+
+    -ios-button-text-color: #0D0F16;
+    -ios-button-normal-background-color: #2233E6;
+    -ios-button-normal-background-alpha: 0.08;
+}
+
+
+/*
+ Message Style
+ 01 = 묶음 첫 말풍선 (보낸 쪽 삐죽머리 / 받은 쪽 빼꼼 얼굴)
+ 02 = 연속 말풍선 (장식 없음)
+ */
+
+MessageCellStyle-Send
+{
+    -ios-background-image: 'chatroomBubbleSend01.png' 18px 33px;
+    -ios-selected-background-image: 'chatroomBubbleSend01.png' 18px 33px;
+    -ios-group-background-image: 'chatroomBubbleSend02.png' 18px 17px;
+    -ios-group-selected-background-image: 'chatroomBubbleSend02.png' 18px 17px;
+    -ios-title-edgeinsets: 24px 13px 8px 19px;      /* top, left, bottom, right */
+    -ios-group-title-edgeinsets: 8px 13px 8px 19px;
+
+    -ios-text-color: #FFFFFF;
+    -ios-selected-text-color: #FFFFFF;
+    -ios-unread-text-color: #2233E6;
+}
+
+MessageCellStyle-Receive
+{
+    -ios-background-image: 'chatroomBubbleReceive01.png' 44px 33px;
+    -ios-selected-background-image: 'chatroomBubbleReceive01.png' 44px 33px;
+    -ios-group-background-image: 'chatroomBubbleReceive02.png' 24px 17px;
+    -ios-group-selected-background-image: 'chatroomBubbleReceive02.png' 24px 17px;
+    -ios-title-edgeinsets: 24px 19px 8px 13px;
+    -ios-group-title-edgeinsets: 8px 19px 8px 13px;
+
+    -ios-text-color: #0D0F16;
+    -ios-selected-text-color: #0D0F16;
+    -ios-unread-text-color: #2233E6;
+}
+
+
+/*
+ Passcode Style : 잠금 키패드
+ */
+
+BackgroundStyle-Passcode
+{
+    background-color: #2233E6;
+    -ios-background-image: 'passcodeBgImage.png';
+}
+
+LabelStyle-PasscodeTitle
+{
+    -ios-text-color: #FFFFFF;
+}
+
+PasscodeStyle
+{
+    -ios-bullet-first-image: 'passcodeImgCode01.png';
+    -ios-bullet-second-image: 'passcodeImgCode02.png';
+    -ios-bullet-third-image: 'passcodeImgCode03.png';
+    -ios-bullet-fourth-image: 'passcodeImgCode04.png';
+
+    -ios-bullet-selected-first-image: 'passcodeImgCode01Selected.png';
+    -ios-bullet-selected-second-image: 'passcodeImgCode02Selected.png';
+    -ios-bullet-selected-third-image: 'passcodeImgCode03Selected.png';
+    -ios-bullet-selected-fourth-image: 'passcodeImgCode04Selected.png';
+
+    -ios-keypad-background-color: #1725B8;
+    -ios-keypad-text-normal-color: #FFFFFF;
+
+    -ios-keypad-number-highlighted-image : 'passcodeKeypadPressed.png';
+}
+
+
+/*
+ Notification / Share Bar
+ */
+
+BackgroundStyle-MessageNotificationBar
+{
+    background-color: #F6FAFB;
+}
+
+LabelStyle-MessageNotificationBarName
+{
+    -ios-text-color: #0D0F16;
+}
+
+LabelStyle-MessageNotificationBarMessage
+{
+    -ios-text-color: #4A585E;
+}
+
+BackgroundStyle-DirectShareBar
+{
+    background-color: #F6FAFB;
+}
+
+LabelStyle-DirectShareBarName
+{
+    -ios-text-color: #0D0F16;
+}
+
+LabelStyle-DirectShareBarMessage
+{
+    -ios-text-color: #4A585E;
+}
