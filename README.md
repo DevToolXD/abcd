@@ -5,6 +5,7 @@
 ## 3.0 (새 디자인)
 
 - iOS: [apchin-theme-v3.ktheme](https://github.com/DevToolXD/abcd/raw/refs/heads/claude/two-file-download-egi11f/downloads/apchin-theme-v3.ktheme)
+- Android: [apchin-theme-v3.apk](https://github.com/DevToolXD/abcd/raw/refs/heads/claude/two-file-download-egi11f/downloads/apchin-theme-v3.apk) (패키지 `com.kakao.talk.theme.apchin3`, 2.0과 별개로 설치됨)
 - 소스: `theme-src/` (`build.js`로 이미지 렌더링, `pack.py`로 ktheme/APK 묶기)
 
 ## 2.0 다운로드
